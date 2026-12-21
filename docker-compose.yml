@@ -74,7 +74,7 @@ services:
       start_period: 10s
 
   openbao:
-    image: openbao/openbao:2.7.3@sha256:ba4b133eb9586630024e71a617e66f37f29cc3534cdd46a6233e098ceded8dc9
+    image: openbao/openbao:2.7.4@sha256:6e7c059d654591ae0bc342e9d86d7f8e8c63ecc3353d1b7ea9087da302969908
     restart: unless-stopped
     command:
       - server
@@ -107,7 +107,7 @@ services:
       start_period: 5s
 
   tunnel-client:
-    image: ghcr.io/openai/tunnel-client:0.0.21@sha256:983df88cd56d49ae3863ae52b751d106c95aba8a03783c87ac2304b4e0cd154a
+    image: ghcr.io/openai/tunnel-client:0.0.23@sha256:6142bf2ce43d806076f2feaeb1517c526117febd68a6b458b7b9dc9d3225a1b7
     restart: unless-stopped
     depends_on:
       mcp:
